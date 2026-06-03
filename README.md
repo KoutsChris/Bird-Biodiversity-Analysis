@@ -1,4 +1,4 @@
-# Bird Biodiversity Analysis — Python & GBIF API
+# Bird Biodiversity Analysis - Python & GBIF API
 
 Analysis of 238k bird observations from the GBIF API (2001–2025), focusing on species distribution, temporal trends and geospatial patterns across Greece.
 
